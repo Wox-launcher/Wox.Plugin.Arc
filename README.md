@@ -1,7 +1,3 @@
-# Wox.Plugin.Arc
+Arc is sunset, so there's no need for this plugin to exist anymore.
 
-A Wox plugin to search tabs of arc browser (only support macos).
-
-# How to Install
-
-Run `wpm install arc` in Wox.
+https://resources.arc.net/hc/en-us/articles/44412972248471-Arc-Sunset-Key-Dates-and-What-to-Expect
